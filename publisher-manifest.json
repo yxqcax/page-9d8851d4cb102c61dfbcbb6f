@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "6d19471c7ca88da9495f4567",
+  "owner": "yxqcax",
+  "repo": "page-9d8851d4cb102c61dfbcbb6f",
+  "title": "魔戒",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9d8851d4cb102c61dfbcbb6f",
+      "a": "魔戒",
+      "b": "",
+      "entity": "魔戒",
+      "brand": "魔戒",
+      "separator": "",
+      "path": "index.html",
+      "hash": "e0daa438dfb7842d16da4a6e8caf36a6cdce8bbbea1d41b0980d180a79a5ee7d",
+      "content": {
+        "keyword1": "魔戒",
+        "keyword2": "",
+        "primary_entity": "魔戒",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "魔戒是面向个人与小团队的机场订阅站点，说明 VPN 梯子网络加速、加速器接入与客户端选择，并提供官网下载入口与套餐对照，帮助按系统完成导入与连接。",
+          "AI_DESCRIPTION": "魔戒是面向个人与小团队的机场订阅站点，说明 VPN 梯子网络加速、加速器接入与客户端选择，并提供官网下载入口与套餐对照，帮助按系统完成导入与连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>html,body{margin:0;padding:0;background:#071422;color:#e7f3f6;font-family:PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif;line-height:1.7;font-size:16px;}*{box-sizing:border-box;}a{color:#2ee6d6;text-decoration:none;}a:hover{text-decoration:underline;}header{border-bottom:1px solid #1a3a52;background:#06101c;position:sticky;top:0;z-index:5;}header .bar{max-width:1080px;margin:0 auto;padding:14px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;}header .mark{font-weight:700;letter-spacing:.12em;color:#7af0e6;font-size:14px;}nav{display:flex;flex-wrap:wrap;gap:14px 18px;font-size:14px;}nav a{color:#c5dde4;}main{max-width:1080px;margin:0 auto;padding:28px 18px 64px;}h1{font-size:clamp(28px,6vw,46px);line-height:1.2;margin:8px 0 18px;color:#f3fcfd;}h2{font-size:clamp(22px,4vw,30px);margin:0 0 12px;color:#f0fbfb;}h3{font-size:18px;margin:0 0 8px;color:#7af0e6;}p{margin:0 0 12px;color:#d5e8ee;}ul,ol{margin:0 0 14px;padding-left:1.2em;color:#d5e8ee;}li{margin:0 0 6px;}.kicker{color:#2ee6d6;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px;}.lead{font-size:18px;color:#cfe7ee;max-width:40em;}.grid{display:grid;grid-template-columns:1fr;gap:22px;margin:22px 0 36px;}.panel{background:#0c1f35;border:1px solid #1a3a52;padding:20px 20px 8px;}.note{border-left:3px solid #2ee6d6;padding:4px 0 4px 14px;color:#b7d3dc;font-size:15px;margin:12px 0 20px;}.band{background:#0a1b2e;border:1px solid #1a3a52;padding:22px 18px;margin:28px 0;}.muted{color:#9bb8c4;}.steps{counter-reset:step;list-style:none;padding:0;}.steps li{counter-increment:step;margin:0 0 14px;padding:12px 14px 12px 52px;position:relative;background:#0c1f35;border:1px solid #1a3a52;}.steps li::before{content:counter(step);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:#12364a;color:#2ee6d6;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;line-height:28px;text-align:center;}details{border-bottom:1px solid #1a3a52;padding:10px 0;}summary{cursor:pointer;font-weight:600;color:#eaf7f8;padding:6px 0;}details p{margin:8px 0 6px;color:#c5dde4;}footer{max-width:1080px;margin:0 auto;padding:8px 18px 40px;color:#8eacb6;font-size:13px;border-top:1px solid #1a3a52;}@media(min-width:800px){.grid-2{grid-template-columns:1.25fr .75fr;align-items:start;}.grid-3{grid-template-columns:1fr 1fr 1fr;}.split{grid-template-columns:1fr 1fr;}}</style><header><div class=\"bar\"><span class=\"mark\">魔戒 · 订阅阅读</span><nav><a href=\"#intro\">简介</a><a href=\"#clients\">客户端</a><a href=\"#scenes\">场景</a><a href=\"#guide\">操作说明</a><a href=\"#plans\">套餐</a><a href=\"#faq\">问答</a></nav></div></header><main><p class=\"kicker\">机场订阅 / VPN 梯子 / 加速器</p><h1>魔戒</h1><p class=\"lead\">把网络加速当成一份可编辑的工作流：先选客户端，再导入订阅，最后按场景切换策略。魔戒页面把选择顺序写清楚，避免一上来就被套餐名淹没。</p><section id=\"intro\"><div class=\"grid grid-2\"><div><h2>品牌简介</h2><p>魔戒是面向个人与小团队的机场订阅品牌，主题落在 VPN 梯子网络加速、加速器接入与客户端下载指引。页面不堆空洞口号，只说明三件事：订阅用来做什么、客户端如何配对、日常怎样操作。</p><p>所谓机场，指的是把节点与流量打包成可导入的订阅链接；你在本机或手机安装兼容客户端后，用该链接拉取配置并连接。魔戒把「先客户端、后套餐」作为阅读路径，是因为同样一份订阅，在不同软件里的导入入口、分流规则和更新方式并不相同。</p><p>本页可视为魔戒官网信息页：介绍使用边界、操作顺序与常见问题。具体价格与客户端入口由下方固定模块展示，正文不重复套餐数字，也不另给下载地址。</p></div><aside class=\"panel\"><h3>阅读要点</h3><ul><li>先确认设备系统，再打开客户端区对照。</li><li>订阅导入一次即可，后续以更新订阅为主。</li><li>流媒体、远程办公与游戏加速是不同策略，不要混用同一套规则。</li><li>多设备同时在线受套餐约束，以结算页说明为准。</li></ul><p class=\"note\">若你只想尽快上手：滑到「客户端选择」，装好软件后再看套餐。</p></aside></div></section><section id=\"clients\" class=\"band\"><h2>客户端选择是第一件事</h2><p>魔戒强调客户端选择，是因为加速效果往往卡在软件不匹配，而不是「有没有订阅」。电脑、手机、路由器对应的协议字段、订阅格式和规则语法并不完全互通。选错客户端，轻则无法更新，重则分流失效。</p><div class=\"grid split\"><div class=\"panel\"><h3>按系统收窄范围</h3><p>iOS 常见路径是带订阅导入的代理工具；Android 则更常见图形化规则客户端。Windows 与 macOS 适合需要规则编辑、网卡模式或系统代理切换的用户。路由器适合全家设备共用同一出口，但配置成本更高，不建议作为第一次尝试。</p><p class=\"muted\">不要同时开两个系统级代理，以免路由互相覆盖。</p></div><div class=\"panel\"><h3>按使用习惯配对</h3><p>如果你只想「打开即连」，选界面清晰、一键连接的客户端。如果你需要按域名分流、绕过国内站点或给游戏单独走线路，选支持规则集与策略组的客户端。团队协作时，尽量统一同一类软件，减少互相教学成本。</p><p class=\"muted\">订阅能用，不代表规则已经按你的场景写好，导入后仍要检查策略。</p></div></div><h3>下载与导入入口</h3><p>以下模块由站点统一注入真实客户端链接。请只从该区域获取安装包或商店入口，不要在正文或搜索结果里另找来源。装好后回到本页，按操作说明导入订阅。</p>{{CLIENTS_HTML}}</section><section id=\"scenes\"><h2>使用场景</h2><p>魔戒把场景写成编辑栏，方便你对照自己的日常，而不是用同一套「全能加速」句子概括所有需求。</p><div class=\"grid grid-3\"><article class=\"panel\"><h3>跨境查阅与协作</h3><p>资料站、代码托管、在线文档在跨地区访问时容易抖动。适合在电脑客户端里把相关域名放入代理列表，其余国内流量直连，减少无关延迟。</p></article><article class=\"panel\"><h3>影音与内容库</h3><p>片库、播客与部分直播对解锁地区敏感。需要在客户端里单独策略，而不是全局代理。全局模式会把所有流量送出，既占用量，也让本地服务变慢。</p></article><article class=\"panel\"><h3>远程桌面与会议</h3><p>会议软件对丢包敏感。优先稳定链路，并避免与大流量下载抢带宽。若只是开会，可临时降低其他设备上的连接数。</p></article></div><div class=\"grid split\"><article class=\"panel\"><h3>游戏与实时对战</h3><p>实时游戏依赖低抖动，而不是单纯「开了加速器」。只把游戏进程或相关端口纳入代理，大厅与更新包可以分开处理。手机热点分享给主机时，注意设备台数是否超出套餐允许范围。</p></article><article class=\"panel\"><h3>差旅与公用网络</h3><p>酒店与咖啡馆网络常有劫持或限制。先连上魔戒订阅对应的配置，再登录网银或公司后台。公用电脑不要保存订阅二维码截图，用完在客户端里删除配置。</p></article></div></section><section id=\"guide\"><h2>操作说明</h2><p>把魔戒当作一次可复盘的安装，而不是一次性神秘设置。下列步骤适用于大多数兼容订阅的客户端；按钮名称可能略有差异，顺序保持不变。</p><ol class=\"steps\"><li>在本页确认设备系统，进入客户端区下载或打开对应软件，完成安装与必要权限（VPN 配置、本地网络等）。</li><li>到套餐区选定方案并完成开通，在用户中心复制订阅链接。链接视为密钥，不要发到群聊或截图保存到公开相册。</li><li>打开客户端的订阅 / 配置页面，选择「从 URL 导入」或等价入口，粘贴链接并更新。成功后应能看到策略组或节点列表。</li><li>按场景选择规则：日常浏览用分流；需要解锁时再切到对应策略；下载大文件前确认是否走远程出口。</li><li>连接后先访问一个你真正要用的站点做验证。若失败，先更新订阅、切换规则模式，再考虑更换客户端，而不是反复重装系统。</li></ol><p class=\"note\">更新订阅与更换节点是两件事。规则过期时更新订阅；单条线路不稳时再切换，不要每次失败都重新导入。</p></section><section id=\"plans\"><h2>订阅方案</h2><p>套餐对照、价格与权益以下方注入模块为准。正文不改写额度、设备数或年付数字。选择时优先看设备台数与流量是否覆盖你的同时在线习惯，再看是否需要更细的线路策略。</p>{{PLANS_HTML}}</section><section id=\"faq\"><h2>常见问题</h2><details><summary>魔戒是什么？和普通 VPN 有何不同？</summary><p>魔戒是机场订阅品牌：你获得的是可导入客户端的配置与流量配额，而不是某一个写死的单机程序。VPN 梯子、加速器在日常口语里常混用；在操作层面，关键是客户端能否正确拉取订阅并按规则分流。本页作为魔戒官网说明页，只描述这一使用方式。</p></details><details><summary>为什么把客户端选择放在套餐前面？</summary><p>因为同一条订阅在不同软件中的表现取决于导入格式、规则语法和系统权限。先装对客户端，后面的开通与更新才有落点。若先付款再找软件，容易装到不兼容的工具，误以为服务不可用。</p></details><details><summary>如何完成一次从下载到连接的操作？</summary><p>按本页顺序：在客户端区获取对应系统软件，安装后复制订阅 URL，在软件内导入并更新，选择分流或全局后连接。验证时用真实要访问的页面，而不是只看「已连接」状态灯。详细分解见「操作说明」。</p></details><details><summary>哪些场景适合开全局，哪些必须分流？</summary><p>仅在目标服务几乎全部位于海外、且你能接受本地应用变慢时使用全局。影音解锁、办公协作、游戏加速通常应分流：把名单内域名或进程送出，其余直连。公用网络下可临时全局，离开后再改回分流。</p></details><details><summary>多台设备一起用要注意什么？</summary><p>同时在线数量以你所选套餐说明为准。笔记本、手机、平板都算设备。建议在不用的终端断开，而不是长期挂起。家庭共用时，优先把稳定需求放在一台常开设备或路由器上，避免每人各开全局。</p></details><details><summary>连接不稳定时，应该先查哪几项？</summary><p>依次检查：系统代理是否被其他软件占用、订阅是否已更新、当前策略是否误伤国内站点、本地时间是否准确。仍不行再更换节点或换一个同系统客户端。不要在未排除本地冲突前反复重装。</p></details><details><summary>可以在哪里获取官方下载？</summary><p>客户端安装入口以本页「客户端选择」中的注入模块为准，那是本站集中放置的官网下载位置。正文不另列第三方盘或短链。若模块暂时不可见，停留在本页刷新，而不是转向来历不明的镜像。</p></details></section></main><footer><p>魔戒 · 机场订阅与客户端下载说明。页面锚点仅用于站内阅读，套餐数值以模块显示为准。</p></footer>",
+          "hash": "6b19e4cbb4a687f6cb33399a7e89456e62f2ff47651a88f1ec9ec4ace329cbec",
+          "seo": {
+            "title": "魔戒官网 | VPN 梯子网络加速、加速器与客户端下载",
+            "keywords": "魔戒,魔戒官网,魔戒机场,魔戒 VPN,机场订阅,VPN 梯子,网络加速,加速器,客户端下载,官方下载",
+            "description": "魔戒是面向个人与小团队的机场订阅站点，说明 VPN 梯子网络加速、加速器接入与客户端选择，并提供官网下载入口与套餐对照，帮助按系统完成导入与连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hws9wbf.cn",
+    "host": "web.hws9wbf.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "999ew.cn",
+      "url": "https://999ew.cn/",
+      "label": "魔戒",
+      "apex": "999ew.cn",
+      "kind": null,
+      "identity": "vxspeg9bv/page-0b84603d0eb599eaf789f1cd"
+    },
+    {
+      "host": "bggdjp.cn",
+      "url": "https://bggdjp.cn/",
+      "label": "魔戒",
+      "apex": "bggdjp.cn",
+      "kind": null,
+      "identity": "pwk8xwvp/page-6c4e6880f26af3a8a6cfcca5"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "482474011a8684431d3fe88bb2927e53b322d42e7a32d41efc46968856a0e892",
+    "sitemap.xml": "40e6c10afbb16d00d3cf38be01d3acb52823e041965abfe67e5ab9c75ecfc267",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "892ef2f71bad61cc4c27012dc8f8a1ebd9645ad825960943fb581a80f907e2b7",
+    "robots.txt": "91129e8169d43a3204bbddbac5bd1b7ed4edf93f411668bc9cd4dde817c6732c",
+    "1ca5abe1d732a37e70165420a7059d35.txt": "b6e88d63a8fd9c0a31dbfbce0183a3e141bf574301e726f9549165abf95c8db2"
+  },
+  "revision": "0c617e933c07a16549431625deed120177c8a6f168083a01918c47caec6eb9cf"
+}

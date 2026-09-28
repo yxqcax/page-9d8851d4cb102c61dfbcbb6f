@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web.hws9wbf.cn/sitemap.xml
